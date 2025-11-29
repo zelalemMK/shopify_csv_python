@@ -1,0 +1,52 @@
+[MASTER]
+# Python code to execute, usually for sys.path manipulation
+init-hook='import sys; sys.path.append(".")'
+
+[MESSAGES CONTROL]
+# Disable specific warnings
+disable=
+    C0111,  # missing-docstring (we'll handle this gradually)
+    R0913,  # too-many-arguments
+    R0914,  # too-many-locals
+    W0511   # fixme
+
+[FORMAT]
+# Maximum number of characters on a single line
+max-line-length=100
+
+# String used for indentation (4 spaces)
+indent-string='    '
+
+[BASIC]
+# Good variable names which should always be accepted
+good-names=i,j,k,df,s3,e
+
+# Regular expression matching correct function names
+function-rgx=[a-z_][a-z0-9_]{2,50}$
+
+# Regular expression matching correct variable names
+variable-rgx=[a-z_][a-z0-9_]{2,50}$
+
+# Regular expression matching correct constant names
+const-rgx=(([A-Z_][A-Z0-9_]*)|(__.*__))$
+
+[DESIGN]
+# Maximum number of arguments for function / method
+max-args=7
+
+# Maximum number of locals for function / method body
+max-locals=20
+
+# Maximum number of return / yield for function / method body
+max-returns=6
+
+# Maximum number of branch for function / method body
+max-branches=15
+
+[IMPORTS]
+# Enforce import order
+import-order-style=pep8
+
+[SIMILARITIES]
+# Minimum lines number of a similarity
+min-similarity-lines=6

@@ -1,3 +1,20 @@
+"""
+DEPRECATED: This file is deprecated and kept for reference only.
+Please use convert_cpu.py instead, which includes:
+- Type hints and better documentation
+- Improved error handling
+- Configurable command-line arguments
+- Parallel processing for better performance
+- Better variable naming and constants
+"""
+
+import warnings
+warnings.warn(
+    "Convert_final.py is deprecated. Please use convert_cpu.py instead.",
+    DeprecationWarning,
+    stacklevel=2
+)
+
 import pandas as pd
 import boto3
 import requests
